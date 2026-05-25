@@ -1,168 +1,262 @@
-<h1 align="center">
-Hi, I'm Sharat S Unnithan 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
-</h1>
-
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=1000&color=FF7722&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;React+%2B+Node+%2B+Django;UI%2FUX+Focused+Builder;AI+Integrated+Applications" 
-  />
-</div>
-
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
-
-<h3 align="center">Full Stack Developer · Design Driven</h3>
-
-<p align="center">
-BCA Final Year Student (2026) · Kerala, India<br/>
-I build modern web applications combining frontend design, backend systems, and practical integrations
-</p>
-
-<p align="center">
-Focused on <b>clean UI</b>, <b>structured backend</b>, and <b>real-world usability</b>
-</p>
-
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
-
-<h3 align="center">Technical Stack</h3>
-
-<h4 align="center">Frontend Development</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
-
-<h4 align="center">Backend & APIs</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,nodejs,express" />
-</p>
-
-<h4 align="center">Databases</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-<h4 align="center">AI / ML</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow" />
-</p>
-
-<h4 align="center">Design & Creativity</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma" />
-  <img src="https://img.shields.io/badge/Canva-FF7722?style=for-the-badge&logo=canva&logoColor=white"/>
-</p>
-
-<h4 align="center">Version Control & Hosting</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://img.shields.io/badge/GitHub%20Pages-FF7722?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Netlify-FF7722?style=for-the-badge&logo=netlify&logoColor=white"/>
-</p>
-
-<h4 align="center">Development Environment</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode" />
-  <img src="https://img.shields.io/badge/ChatGPT-FF7722?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
-
-<h4 align="center">Content Creation & Media</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/YouTube-FF7722?style=for-the-badge&logo=youtube&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OBS-FF7722?style=for-the-badge&logo=obsstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Valorant-FF7722?style=for-the-badge&logo=riotgames&logoColor=white"/>
-</p>
-
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
-
-<h3 align="center">Development Approach</h3>
-
-<p align="center">
-Design → Build → Integrate → Deploy
-</p>
-
-<p align="center">
-UI/UX Thinking · Backend Logic · Database Structure · AI Integration
-</p>
-
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
-
-<h3 align="center">Featured Projects</h3>
-
 <div align="center">
 
-| Project | Highlights |
-|--------|-----------|
-| **INSANE Login Party** | Creative UI, animations, interactive frontend |
-| **Expense Tracker V2** | Django backend, database integration, admin panel |
-| **Local Mart** | MySQL-based system with structured data handling |
-| **Major Project** | React + Node.js + TensorFlow integration |
+<!-- ══════════════════════ HEADER ══════════════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF7722&height=200&section=header&text=Sharat%20S%20Unnithan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Design%20Driven&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+
+<!-- Typing SVG -->
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=1000&color=FF7722&center=true&vCenter=true&width=900&lines=🚀+Full+Stack+Developer;⚛️+React+%2B+Node.js+%2B+Django;🎨+UI%2FUX+Focused+Builder;🤖+AI+Integrated+Applications;🌐+Building+the+web,+one+pixel+at+a+time" alt="Typing SVG" />
+
+<br/>
+
+<!-- Profile views + socials quick bar -->
+<a href="https://www.sharat-s-unnithan.ct.ws/sharat-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-FF7722?style=flat-square&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/sharat-s-unnithan-b363852a7">
+  <img src="https://img.shields.io/badge/LinkedIn-FF7722?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://instagram.com/gamer_sharat_">
+  <img src="https://img.shields.io/badge/Instagram-FF7722?style=flat-square&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://www.youtube.com/@GamerSharat">
+  <img src="https://img.shields.io/badge/YouTube-FF7722?style=flat-square&logo=youtube&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=SHARAT-S-UNNITHAN&color=FF7722&style=flat-square&label=Profile+Views" />
 
 </div>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
+<br/>
 
-<h3 align="center">Certifications</h3>
+<!-- ══════════════════════ ABOUT ══════════════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+
+```ts
+const sharat = {
+  name      : "Sharat S Unnithan",
+  location  : "Kerala, India 🌿",
+  education : "BCA Final Year · Class of 2026",
+  role      : "Full Stack Developer",
+  philosophy: "Design → Build → Integrate → Deploy",
+  interests : ["Clean UI", "Structured Backends", "AI Integrations", "Gaming 🎮"],
+  currentlyLearning: ["Advanced React Patterns", "TensorFlow", "System Design"],
+  funFact   : "I debug with console.log and I'm not ashamed 😄",
+};
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+
+<br/>
+
+<!-- ══════════════════════ TECH STACK ══════════════════════ -->
 
 <div align="center">
 
-| Certification | Focus |
-|--------------|------|
-| AWS S3 Basics | Cloud fundamentals |
-| Introduction to AI | Machine learning concepts |
-| Crash Course on Python | Programming |
-| Software Engineering | Development principles |
-| OS & Security | System fundamentals |
-| AI Productivity | Applied AI tools |
-| Professional Communication | Communication skills |
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**🎨 Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark&perline=4" />
+
+</td>
+<td align="center" width="33%">
+
+**⚙️ Backend & APIs**
+
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express&theme=dark&perline=4" />
+
+</td>
+<td align="center" width="33%">
+
+**🗄️ Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark&perline=4" />
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+**🤖 AI / ML**
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark&perline=4" />
+
+</td>
+<td align="center" width="33%">
+
+**🎨 Design**
+
+<img src="https://skillicons.dev/icons?i=figma&theme=dark&perline=4" />
+<img src="https://img.shields.io/badge/Canva-FF7722?style=flat-square&logo=canva&logoColor=white"/>
+
+</td>
+<td align="center" width="33%">
+
+**🔧 Tools & DevOps**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=4" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
+<br/>
 
-<h3 align="center">GitHub Insights</h3>
+<!-- ══════════════════════ PROJECTS ══════════════════════ -->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SHARAT-S-UNNITHAN&show_icons=true&hide_border=true&title_color=FF7722&icon_color=FF7722&text_color=444&bg_color=ffffff" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARAT-S-UNNITHAN&layout=compact&hide_border=true&title_color=FF7722&text_color=444&bg_color=ffffff" height="160"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARAT-S-UNNITHAN&theme=default" width="95%" />
-</p>
+<br/>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
+<div align="center">
 
-<h3 align="center">Connect</h3>
+## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://www.sharat-s-unnithan.ct.ws/sharat-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-FF7722?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/sharat-s-unnithan-b363852a7">
-    <img src="https://img.shields.io/badge/LinkedIn-FF7722?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/gamer_sharat_">
-    <img src="https://img.shields.io/badge/Instagram-FF7722?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.youtube.com/@GamerSharat">
-    <img src="https://img.shields.io/badge/YouTube-FF7722?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-</p>
+</div>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<h3 align="center">Philosophy</h3>
+### 🎉 INSANE Login Party
+> Creative login UI with dynamic animations and interactive frontend effects
 
-<p align="center">
-"Creativity is intelligence having fun." — Albert Einstein  
-</p>
+**Tech:** `HTML` `CSS` `JavaScript`
 
-<p align="center">
-"You don't need to be great to start, but you need to start to be great." — Zig Ziglar  
-</p>
+✅ Multi-step animations · ✅ Interactive UI · ✅ Creative transitions
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━</p>
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SHARAT-S-UNNITHAN&color=FF7722&style=flat" />
-</p>
+### 💰 Expense Tracker V2
+> Full-featured expense management system with admin panel
+
+**Tech:** `Django` `SQLite` `Python`
+
+✅ Django backend · ✅ Database integration · ✅ Admin panel
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏪 Local Mart
+> Structured e-commerce/inventory platform with relational database design
+
+**Tech:** `MySQL` `Django` `Python`
+
+✅ MySQL integration · ✅ Relational schema · ✅ Clean data layer
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Major Project *(In Progress)*
+> AI-powered full stack application integrating ML inference
+
+**Tech:** `React` `Node.js` `TensorFlow`
+
+🔄 In Progress · ✅ ML integration · ✅ REST APIs
+
+</td>
+</tr>
+</table>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+<br/>
+
+<!-- ══════════════════════ GITHUB STATS ══════════════════════ -->
+
+<div align="center">
+
+## 📊 GitHub Insights
+
+<img src="https://github-readme-stats.vercel.app/api?username=SHARAT-S-UNNITHAN&show_icons=true&hide_border=true&title_color=FF7722&icon_color=FF7722&text_color=c9d1d9&bg_color=0d1117&rank_icon=github" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARAT-S-UNNITHAN&layout=compact&hide_border=true&title_color=FF7722&text_color=c9d1d9&bg_color=0d1117" height="170"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=SHARAT-S-UNNITHAN&theme=dark&hide_border=true&ring=FF7722&fire=FF7722&currStreakLabel=FF7722&background=0d1117" width="60%"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARAT-S-UNNITHAN&theme=github_dark" width="95%" />
+
+</div>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+<br/>
+
+<!-- ══════════════════════ CERTIFICATIONS ══════════════════════ -->
+
+<div align="center">
+
+## 🏆 Certifications
+
+| 🎓 Certification | 🏷️ Domain |
+|:----------------|:----------|
+| AWS S3 Basics | ☁️ Cloud Fundamentals |
+| Introduction to AI | 🤖 Machine Learning Concepts |
+| Crash Course on Python | 🐍 Programming |
+| Software Engineering | 🏗️ Development Principles |
+| OS & Security | 🔐 System Fundamentals |
+| AI Productivity | ⚡ Applied AI Tools |
+| Professional Communication | 🗣️ Communication Skills |
+
+</div>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+<br/>
+
+<!-- ══════════════════════ ACTIVITY GRAPH ══════════════════════ -->
+
+<div align="center">
+
+## 📈 Contribution Activity
+
+[![Sharat's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SHARAT-S-UNNITHAN&bg_color=0d1117&color=FF7722&line=FF7722&point=ffffff&area=true&hide_border=true)](https://github.com/SHARAT-S-UNNITHAN)
+
+</div>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF7722&height=2&section=header" width="100%"/>
+<br/>
+
+<!-- ══════════════════════ PHILOSOPHY ══════════════════════ -->
+
+<div align="center">
+
+## 💭 Philosophy
+
+> *"Creativity is intelligence having fun."* — Albert Einstein
+
+> *"You don't need to be great to start, but you need to start to be great."* — Zig Ziglar
+
+<br/>
+
+**Let's build something amazing together! 🚀**
+
+<br/>
+
+<a href="https://www.sharat-s-unnithan.ct.ws/sharat-portfolio/">
+  <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-FF7722?style=for-the-badge&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:your.email@example.com">
+  <img src="https://img.shields.io/badge/📧%20Get%20In%20Touch-FF7722?style=for-the-badge&logoColor=white"/>
+</a>
+
+</div>
+
+<!-- ══════════════════════ FOOTER ══════════════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF7722&height=120&section=footer" width="100%"/>
