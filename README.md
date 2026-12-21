@@ -24,12 +24,16 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO-INTERNSHIPS_%26_COLLABS-FF6B35?style=for-the-badge&labelColor=0D1117" alt="Open to internships"/>
-<img src="https://img.shields.io/badge/%F0%9F%8E%93_BCA-FINAL_YEAR_2026-0D1117?style=for-the-badge&labelColor=FF6B35" alt="BCA 2026"/>
-<img src="https://img.shields.io/badge/%F0%9F%93%8D-KERALA_%7C_INDIA-0D1117?style=for-the-badge&labelColor=58A6FF" alt="Kerala"/>
+<img src="https://img.shields.io/badge/OPEN_TO-INTERNSHIPS_%26_COLLABS-FF6B35?style=for-the-badge&labelColor=0D1117" alt="Open to internships"/>
+<img src="https://img.shields.io/badge/BCA-FINAL_YEAR_2026-161B22?style=for-the-badge&labelColor=FF6B35" alt="BCA 2026"/>
+<img src="https://img.shields.io/badge/KERALA-INDIA-161B22?style=for-the-badge&labelColor=58A6FF" alt="Kerala India"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING_%26_LEARNING-161B22?style=for-the-badge&labelColor=A371F7" alt="Status"/>
 
 <br/><br/>
 
+<a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/REPOSITORIES-77-161B22?style=for-the-badge&labelColor=FF6B35" alt="77 repositories"/>
+</a>
 <img src="https://komarev.com/ghpvc/?username=SHARAT-S-UNNITHAN&color=FF6B35&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 
 <br/><br/>
@@ -43,76 +47,50 @@
 <div align="center">
 
 <details open>
-<summary><b>🧭 &nbsp;TABLE OF CONTENTS &nbsp;—&nbsp; click a section</b></summary>
+<summary><b>TABLE OF CONTENTS &nbsp;—&nbsp; jump to any section</b></summary>
 
 <br/>
 
 <table>
 <tr>
 <td align="center" width="33%">
-
-**[👤 About Me](#about-me)**<br/>
-<sub>who I am & what drives me</sub>
-
+<a href="#about-me"><img src="https://img.shields.io/badge/01-About_Me-161B22?style=for-the-badge&labelColor=FF6B35" alt="About Me"/></a>
 </td>
 <td align="center" width="33%">
-
-**[📊 GitHub Dashboard](#github-dashboard)**<br/>
-<sub>live stats & activity</sub>
-
+<a href="#github-dashboard"><img src="https://img.shields.io/badge/02-Dashboard-161B22?style=for-the-badge&labelColor=FF6B35" alt="Dashboard"/></a>
 </td>
 <td align="center" width="33%">
-
-**[🎯 Current Focus](#current-focus)**<br/>
-<sub>what I'm building now</sub>
-
+<a href="#current-focus"><img src="https://img.shields.io/badge/03-Current_Focus-161B22?style=for-the-badge&labelColor=FF6B35" alt="Current Focus"/></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-
-**[🧰 Technical Skills](#technical-skills)**<br/>
-<sub>the full arsenal</sub>
-
+<a href="#technical-skills"><img src="https://img.shields.io/badge/04-Technical_Skills-161B22?style=for-the-badge&labelColor=FF6B35" alt="Technical Skills"/></a>
 </td>
 <td align="center" width="33%">
-
-**[🚀 Featured Projects](#featured-projects)**<br/>
-<sub>spotlight builds</sub>
-
+<a href="#featured-projects"><img src="https://img.shields.io/badge/05-Featured_Projects-161B22?style=for-the-badge&labelColor=FF6B35" alt="Featured Projects"/></a>
 </td>
 <td align="center" width="33%">
-
-**[🗄️ Project Vault](#project-vault)**<br/>
-<sub>security · web · python</sub>
-
+<a href="#project-vault"><img src="https://img.shields.io/badge/06-Project_Vault-161B22?style=for-the-badge&labelColor=FF6B35" alt="Project Vault"/></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-
-**[🛡️ Cybersecurity & Labs](#cybersecurity--labs)**<br/>
-<sub>writeups & CTF walkthroughs</sub>
-
+<a href="#cybersecurity--labs"><img src="https://img.shields.io/badge/07-Cybersecurity_%26_Labs-161B22?style=for-the-badge&labelColor=FF6B35" alt="Cybersecurity and Labs"/></a>
 </td>
 <td align="center" width="33%">
-
-**[🏅 Certifications](#certifications)**<br/>
-<sub>7 verified credentials</sub>
-
+<a href="#certifications"><img src="https://img.shields.io/badge/08-Certifications-161B22?style=for-the-badge&labelColor=FF6B35" alt="Certifications"/></a>
 </td>
 <td align="center" width="33%">
-
-**[🎮 Beyond The Code](#beyond-the-code)**<br/>
-<sub>gaming · design · content</sub>
-
+<a href="#beyond-the-code"><img src="https://img.shields.io/badge/09-Beyond_The_Code-161B22?style=for-the-badge&labelColor=FF6B35" alt="Beyond The Code"/></a>
 </td>
 </tr>
 <tr>
-<td align="center" colspan="3">
-
-**[💭 Philosophy](#philosophy)** &nbsp;•&nbsp; **[🤝 Let's Connect](#lets-connect--create-something-amazing)**
-
+<td align="center" width="33%">
+<a href="#philosophy"><img src="https://img.shields.io/badge/10-Philosophy-161B22?style=for-the-badge&labelColor=FF6B35" alt="Philosophy"/></a>
+</td>
+<td align="center" colspan="2">
+<a href="#lets-connect--create-something-amazing"><img src="https://img.shields.io/badge/11-Lets_Connect-161B22?style=for-the-badge&labelColor=FF6B35" alt="Lets Connect"/></a>
 </td>
 </tr>
 </table>
@@ -218,7 +196,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Design_%E2%86%92_Build_%E2%86%92_Deploy-FF6B35?style=flat-square&labelColor=0D1117" alt="workflow"/>
+<a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/Design_%E2%86%92_Build_%E2%86%92_Deploy-161B22?style=flat-square&labelColor=FF6B35" alt="Design, Build, Deploy"/>
+</a>
 
 </div>
 
@@ -238,29 +218,29 @@
 
 <br/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SHARAT-S-UNNITHAN&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=FF6B35&icon_color=FF6B35&text_color=C9D1D9&ring_color=FF6B35" alt="GitHub Stats"/>
-<img height="180em" src="https://streak-stats.demolab.com?user=SHARAT-S-UNNITHAN&hide_border=true&background=0D1117&stroke=FF6B35&ring=FF6B35&fire=FF6B35&currStreakNum=FFFFFF&currStreakLabel=FF6B35&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Profile Summary" width="100%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHARAT-S-UNNITHAN&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=C9D1D9" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="GitHub Stats" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SHARAT-S-UNNITHAN&theme=github_dark&utcOffset=5.5" alt="Productive Time" width="49%"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Repos per Language" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Most Commit Language" width="49%"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Profile Summary" width="95%"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Repos per Language" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SHARAT-S-UNNITHAN&theme=github_dark" alt="Most Commit Language" width="48%"/>
+<img src="https://streak-stats.demolab.com?user=SHARAT-S-UNNITHAN&hide_border=true&background=0D1117&stroke=FF6B35&ring=FF6B35&fire=FF6B35&currStreakNum=FFFFFF&currStreakLabel=FF6B35&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" width="100%"/>
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/FF6B35/SHARAT-S-UNNITHAN" alt="Contribution Chart" width="95%"/>
+<img src="https://ghchart.rshah.org/FF6B35/SHARAT-S-UNNITHAN" alt="Contribution Chart" width="100%"/>
 
 <br/>
 
-### 🐍 The Snake Ate My Contributions
+### Contribution Snake
 
 <img src="https://raw.githubusercontent.com/SHARAT-S-UNNITHAN/SHARAT-S-UNNITHAN/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
 
@@ -300,6 +280,10 @@
 └─────────────────────────┘
 ```
 
+<a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/IN_PROGRESS-161B22?style=flat-square&labelColor=EAA21D" alt="in progress"/>
+</a>
+
 </td>
 <td align="center" width="33%">
 
@@ -318,7 +302,7 @@
 ```
 
 <a href="https://sharat-s-unnithan.github.io/Sharat%20S%20Unnithan%20Portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Visit_Live-FF6B35?style=flat-square&logo=vercel&logoColor=white" alt="portfolio"/>
+  <img src="https://img.shields.io/badge/VISIT_LIVE-161B22?style=flat-square&labelColor=FF6B35&logo=vercel&logoColor=white" alt="portfolio"/>
 </a>
 
 </td>
@@ -337,6 +321,10 @@
 │ ▸ Active                │
 └─────────────────────────┘
 ```
+
+<a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/ACTIVE-161B22?style=flat-square&labelColor=3FB950" alt="active"/>
+</a>
 
 </td>
 </tr>
@@ -364,7 +352,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│  HTML5   │  CSS3   │  JavaScript   │  TypeScript   │  React   │   Next.js   │
+│  HTML5  │   CSS3   │  JavaScript   │  TypeScript   │  React   │   Next.js   │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -461,7 +449,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│  Figma  │  Canva   │  Git   │  GitHub   │  VS Code   │  Docker   │  Linux   │
+│  Figma  │   Canva  │   Git   │   GitHub   │   VS Code   │   Docker  │  Linux  │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -518,7 +506,7 @@
 ```
 
 <a href="https://github.com/SHARAT-S-UNNITHAN/Insane-Login-Party" target="_blank">
-  <img src="https://img.shields.io/badge/View_Source-FF6B35?style=flat-square&logo=github&logoColor=white" alt="repo"/>
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=flat-square&labelColor=FF6B35&logo=github&logoColor=white" alt="view source"/>
 </a>
 
 </td>
@@ -541,7 +529,7 @@
 ```
 
 <a href="https://github.com/SHARAT-S-UNNITHAN/EXPENSE_TRACKER_V2_BY_SHA" target="_blank">
-  <img src="https://img.shields.io/badge/View_Source-FF6B35?style=flat-square&logo=github&logoColor=white" alt="repo"/>
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=flat-square&labelColor=FF6B35&logo=github&logoColor=white" alt="view source"/>
 </a>
 
 </td>
@@ -566,7 +554,7 @@
 ```
 
 <a href="https://github.com/SHARAT-S-UNNITHAN/Local_Mart_Final" target="_blank">
-  <img src="https://img.shields.io/badge/View_Source-FF6B35?style=flat-square&logo=github&logoColor=white" alt="repo"/>
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-161B22?style=flat-square&labelColor=FF6B35&logo=github&logoColor=white" alt="view source"/>
 </a>
 
 </td>
@@ -589,7 +577,7 @@
 ```
 
 <a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories" target="_blank">
-  <img src="https://img.shields.io/badge/In_Progress-EAA21D?style=flat-square&logo=github&logoColor=white" alt="wip"/>
+  <img src="https://img.shields.io/badge/IN_PROGRESS-161B22?style=flat-square&labelColor=EAA21D&logo=github&logoColor=white" alt="in progress"/>
 </a>
 
 </td>
@@ -617,13 +605,16 @@
 
 </div>
 
-### 🔐 Security Tooling
+### Security Tooling
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [🛰️ Stegify](https://github.com/SHARAT-S-UNNITHAN/stegify)
+<a href="https://github.com/SHARAT-S-UNNITHAN/stegify" target="_blank">
+  <img src="https://img.shields.io/badge/STEGIFY-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Stegify"/>
+</a>
+
 <sub>Browser-only steganography & forensic workbench</sub>
 
 `TypeScript` · `React` · `AES-256-GCM` · `PWA`
@@ -633,7 +624,10 @@ Hides AES-256-GCM encrypted text & files inside images using salted LSB scatter,
 </td>
 <td width="50%" valign="top">
 
-#### [🧭 CVE Compass](https://github.com/SHARAT-S-UNNITHAN/cve-compass)
+<a href="https://github.com/SHARAT-S-UNNITHAN/cve-compass" target="_blank">
+  <img src="https://img.shields.io/badge/CVE_COMPASS-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="CVE Compass"/>
+</a>
+
 <sub>Prioritised CVE triage dashboard</sub>
 
 `Next.js` · `TypeScript` · `EPSS` · `CISA KEV`
@@ -645,7 +639,10 @@ Correlates KEV, EPSS and ransomware intelligence into remediation deadlines that
 <tr>
 <td width="50%" valign="top">
 
-#### [🦅 Subhawk](https://github.com/SHARAT-S-UNNITHAN/subhawk)
+<a href="https://github.com/SHARAT-S-UNNITHAN/subhawk" target="_blank">
+  <img src="https://img.shields.io/badge/SUBHAWK-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Subhawk"/>
+</a>
+
 <sub>Permission-first subdomain takeover scanner</sub>
 
 `TypeScript` · `DNS` · `Fingerprinting`
@@ -655,8 +652,11 @@ DNS-first checks with provider fingerprinting instead of blind mass requests —
 </td>
 <td width="50%" valign="top">
 
-#### [📋 Domain Security Scorecard](https://github.com/SHARAT-S-UNNITHAN/domain-security-scorecard)
-<sub>Transparent A+ → F domain grading</sub>
+<a href="https://github.com/SHARAT-S-UNNITHAN/domain-security-scorecard" target="_blank">
+  <img src="https://img.shields.io/badge/DOMAIN_SCORECARD-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Domain Security Scorecard"/>
+</a>
+
+<sub>Transparent A+ to F domain grading</sub>
 
 `Next.js` · `TLS` · `SPF/DKIM/DMARC` · `DNSSEC`
 
@@ -667,7 +667,10 @@ One score across TLS, security headers, mail authentication and DNSSEC — with 
 <tr>
 <td width="50%" valign="top">
 
-#### [🛡️ PassGuard](https://github.com/SHARAT-S-UNNITHAN/passguard)
+<a href="https://github.com/SHARAT-S-UNNITHAN/passguard" target="_blank">
+  <img src="https://img.shields.io/badge/PASSGUARD-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="PassGuard"/>
+</a>
+
 <sub>Privacy-first password & breach checker</sub>
 
 `Next.js` · `Tailwind` · `k-anonymity`
@@ -677,14 +680,19 @@ Local strength scoring plus k-anonymity breach lookups — your password never l
 </td>
 <td width="50%" valign="top">
 
-#### [📡 WiFiDrop](https://github.com/SHARAT-S-UNNITHAN/wifidrop)
+<a href="https://github.com/SHARAT-S-UNNITHAN/wifidrop" target="_blank">
+  <img src="https://img.shields.io/badge/WIFIDROP-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="WiFiDrop"/>
+</a>
+
 <sub>Peer-to-peer file transfer, up to 10 GB</sub>
 
 `TypeScript` · `WebRTC`
 
 Send anything straight across devices with a premium, zero-account experience.
 
-&nbsp;[**Live demo →**](https://wifidrop-opal.vercel.app)
+<a href="https://wifidrop-opal.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-161B22?style=flat-square&labelColor=FF6B35&logo=vercel&logoColor=white" alt="live demo"/>
+</a>
 
 </td>
 </tr>
@@ -692,13 +700,16 @@ Send anything straight across devices with a premium, zero-account experience.
 
 <br/>
 
-### 🎨 Web & UI Craft
+### Web & UI Craft
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [🍿 Popcorn Verdict](https://sharat-s-unnithan.github.io/popcorn-verdict/)
+<a href="https://sharat-s-unnithan.github.io/popcorn-verdict/" target="_blank">
+  <img src="https://img.shields.io/badge/POPCORN_VERDICT-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="Popcorn Verdict"/>
+</a>
+
 <sub>A read-only movie review journal</sub>
 
 `TypeScript` · `Next.js` · `Design System`
@@ -706,7 +717,10 @@ Send anything straight across devices with a premium, zero-account experience.
 </td>
 <td width="50%" valign="top">
 
-#### [📒 Ledgerleaf](https://sharat-s-unnithan.github.io/ledgerleaf/)
+<a href="https://sharat-s-unnithan.github.io/ledgerleaf/" target="_blank">
+  <img src="https://img.shields.io/badge/LEDGERLEAF-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="Ledgerleaf"/>
+</a>
+
 <sub>Quiet, focused personal finance UI</sub>
 
 `HTML` · `CSS` · `JavaScript`
@@ -716,8 +730,11 @@ Send anything straight across devices with a premium, zero-account experience.
 <tr>
 <td width="50%" valign="top">
 
-#### [💄 VELOURA — Lip Atelier](https://github.com/SHARAT-S-UNNITHAN/VELOURA---Lip-Atelier)
-<sub>8 shades, Bodoni Moda × Inter, analog-in-digital</sub>
+<a href="https://github.com/SHARAT-S-UNNITHAN/VELOURA---Lip-Atelier" target="_blank">
+  <img src="https://img.shields.io/badge/VELOURA-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="VELOURA Lip Atelier"/>
+</a>
+
+<sub>8 shades, Bodoni Moda x Inter, analog-in-digital</sub>
 
 `JavaScript` · `Typography` · `Art Direction`
 
@@ -726,7 +743,10 @@ No stock photography, no model files — every pixel authored.
 </td>
 <td width="50%" valign="top">
 
-#### [🎬 LUMEN Cinema Design System](https://github.com/SHARAT-S-UNNITHAN/lumen-cinema-design-system)
+<a href="https://github.com/SHARAT-S-UNNITHAN/lumen-cinema-design-system" target="_blank">
+  <img src="https://img.shields.io/badge/LUMEN_CINEMA-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="LUMEN Cinema Design System"/>
+</a>
+
 <sub>16 screens, dark/light, zero dependencies</sub>
 
 `HTML` · `CSS` · `Motion Design`
@@ -736,7 +756,10 @@ No stock photography, no model files — every pixel authored.
 <tr>
 <td width="50%" valign="top">
 
-#### [🥢 Golden Wok](https://github.com/SHARAT-S-UNNITHAN/Golden-Wok-Chinese-Kitchen-by-the-Sea)
+<a href="https://github.com/SHARAT-S-UNNITHAN/Golden-Wok-Chinese-Kitchen-by-the-Sea" target="_blank">
+  <img src="https://img.shields.io/badge/GOLDEN_WOK-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="Golden Wok"/>
+</a>
+
 <sub>Premium one-page restaurant experience</sub>
 
 `HTML` · `CSS` · `Vanilla JS`
@@ -746,7 +769,10 @@ Scroll-driven 3D menu, cocktail reel, fire-and-steam wipe, live booking flow.
 </td>
 <td width="50%" valign="top">
 
-#### [🌤️ SkySense Weather](https://github.com/SHARAT-S-UNNITHAN/SkySense-Weather-)
+<a href="https://github.com/SHARAT-S-UNNITHAN/SkySense-Weather-" target="_blank">
+  <img src="https://img.shields.io/badge/SKYSENSE-A371F7?style=for-the-badge&logo=github&logoColor=white" alt="SkySense Weather"/>
+</a>
+
 <sub>Dynamic backgrounds, hourly charts, AQI</sub>
 
 `TypeScript` · `React`
@@ -757,13 +783,16 @@ Scroll-driven 3D menu, cocktail reel, fire-and-steam wipe, live booking flow.
 
 <br/>
 
-### ⚙️ Full-Stack & Python
+### Full-Stack & Python
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [🤖 Alexa Intelligent Expense Tracker](https://github.com/SHARAT-S-UNNITHAN/alexa-intelligent-expense-tracker)
+<a href="https://github.com/SHARAT-S-UNNITHAN/alexa-intelligent-expense-tracker" target="_blank">
+  <img src="https://img.shields.io/badge/ALEXA_EXPENSE_TRACKER-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="Alexa Intelligent Expense Tracker"/>
+</a>
+
 <sub>Conversational budgeting assistant</sub>
 
 `Django` · `scikit-learn` · `Python`
@@ -773,8 +802,11 @@ Natural-language expense capture with ML-driven budget prediction.
 </td>
 <td width="50%" valign="top">
 
-#### [🥛 Pure Dairy Harvesting](https://github.com/SHARAT-S-UNNITHAN/pure-dairy-harvesting)
-<sub>Farmers → customers, no middlemen</sub>
+<a href="https://github.com/SHARAT-S-UNNITHAN/pure-dairy-harvesting" target="_blank">
+  <img src="https://img.shields.io/badge/PURE_DAIRY_HARVESTING-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="Pure Dairy Harvesting"/>
+</a>
+
+<sub>Farmers to customers, no middlemen</sub>
 
 `Flask` · `Python` · `HTML`
 
@@ -783,7 +815,10 @@ Natural-language expense capture with ML-driven budget prediction.
 <tr>
 <td width="50%" valign="top">
 
-#### [🔗 NovaTrace](https://github.com/SHARAT-S-UNNITHAN/NovaTrace)
+<a href="https://github.com/SHARAT-S-UNNITHAN/NovaTrace" target="_blank">
+  <img src="https://img.shields.io/badge/NOVATRACE-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="NovaTrace"/>
+</a>
+
 <sub>URL shortening, analytics & developer platform</sub>
 
 `React` · `Spring Boot` · `Cloud`
@@ -791,7 +826,10 @@ Natural-language expense capture with ML-driven budget prediction.
 </td>
 <td width="50%" valign="top">
 
-#### [📈 DevMetrics Dashboard](https://github.com/SHARAT-S-UNNITHAN/DevMetrics-Dashboard)
+<a href="https://github.com/SHARAT-S-UNNITHAN/DevMetrics-Dashboard" target="_blank">
+  <img src="https://img.shields.io/badge/DEVMETRICS-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="DevMetrics Dashboard"/>
+</a>
+
 <sub>Contribution & PR review-time analytics</sub>
 
 `HTML` · `Glassmorphism` · `Charts`
@@ -801,7 +839,10 @@ Natural-language expense capture with ML-driven budget prediction.
 <tr>
 <td width="50%" valign="top">
 
-#### [🌌 AETHER OS](https://github.com/SHARAT-S-UNNITHAN/AETHER-OS)
+<a href="https://github.com/SHARAT-S-UNNITHAN/AETHER-OS" target="_blank">
+  <img src="https://img.shields.io/badge/AETHER_OS-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="AETHER OS"/>
+</a>
+
 <sub>Experimental desktop-in-the-browser</sub>
 
 `TypeScript` · `React`
@@ -809,7 +850,10 @@ Natural-language expense capture with ML-driven budget prediction.
 </td>
 <td width="50%" valign="top">
 
-#### [📰 Stock News Aggregator](https://github.com/SHARAT-S-UNNITHAN/stock-news-aggregator)
+<a href="https://github.com/SHARAT-S-UNNITHAN/stock-news-aggregator" target="_blank">
+  <img src="https://img.shields.io/badge/STOCK_NEWS_AGGREGATOR-3FB950?style=for-the-badge&logo=github&logoColor=white" alt="Stock News Aggregator"/>
+</a>
+
 <sub>Market-moving headlines, one feed</sub>
 
 `JavaScript` · `APIs`
@@ -821,21 +865,21 @@ Natural-language expense capture with ML-driven budget prediction.
 <br/>
 
 <details>
-<summary><b>🔍 &nbsp;Browse every project (77 public repositories)</b></summary>
+<summary><b>Browse every project &nbsp;—&nbsp; 77 public repositories</b></summary>
 
 <br/>
 
 <a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories&sort=updated" target="_blank">
-  <img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="all repos"/>
+  <img src="https://img.shields.io/badge/ALL_REPOSITORIES-161B22?style=for-the-badge&labelColor=FF6B35&logo=github&logoColor=white" alt="all repos"/>
 </a>
 <a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories&q=&type=source&language=typescript" target="_blank">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="ts"/>
+  <img src="https://img.shields.io/badge/TYPESCRIPT-161B22?style=for-the-badge&labelColor=3178C6&logo=typescript&logoColor=white" alt="TypeScript"/>
 </a>
 <a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories&q=&type=source&language=python" target="_blank">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
+  <img src="https://img.shields.io/badge/PYTHON-161B22?style=for-the-badge&labelColor=3776AB&logo=python&logoColor=white" alt="Python"/>
 </a>
 <a href="https://github.com/SHARAT-S-UNNITHAN?tab=repositories&q=&type=source&language=shell" target="_blank">
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="shell"/>
+  <img src="https://img.shields.io/badge/SHELL-161B22?style=for-the-badge&labelColor=4EAA25&logo=gnubash&logoColor=white" alt="Shell"/>
 </a>
 
 </details>
@@ -862,7 +906,7 @@ Natural-language expense capture with ML-driven budget prediction.
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 <img src="https://img.shields.io/badge/HackSmarter-FF6B35?style=for-the-badge&logo=hackaday&logoColor=white" alt="HackSmarter"/>
 <img src="https://img.shields.io/badge/VulnHub-2E2E2E?style=for-the-badge&logo=linux&logoColor=white" alt="VulnHub"/>
-<img src="https://img.shields.io/badge/35%2B_WRITEUPS-FF6B35?style=for-the-badge&labelColor=0D1117" alt="writeups"/>
+<img src="https://img.shields.io/badge/35%2B_WRITEUPS-161B22?style=for-the-badge&labelColor=FF6B35" alt="writeups"/>
 
 <br/><br/>
 
@@ -871,82 +915,82 @@ Natural-language expense capture with ML-driven budget prediction.
 </div>
 
 <details>
-<summary><b>🟢 &nbsp;TryHackMe Rooms &nbsp;—&nbsp; 17 walkthroughs</b></summary>
+<summary><b>TryHackMe Rooms &nbsp;—&nbsp; 17 walkthroughs</b></summary>
 
 <br/>
 
 | Room | Focus |
 | :--- | :--- |
-| [Jackpot](https://github.com/SHARAT-S-UNNITHAN/Jackpot-TryHackMe-Walkthrough) | Boot2Root · Web exploitation |
-| [Red Queen Protocol](https://github.com/SHARAT-S-UNNITHAN/Red-Queen-Protocol-TryHackMe-Walkthrough) | Multi-stage attack chain |
-| [SQHell](https://github.com/SHARAT-S-UNNITHAN/SQHell-TryHackMe-Walkthrough) | SQL injection, five ways |
-| [GamingServer](https://github.com/SHARAT-S-UNNITHAN/GamingServer-TryHackMe-Walkthrough) | LXD privilege escalation |
-| [OWASP Top 10 (2025)](https://github.com/SHARAT-S-UNNITHAN/OWASP-Top-10-2025---Complete-Walkthrough) | Full OWASP sweep |
-| [The Guestbook](https://github.com/SHARAT-S-UNNITHAN/The-Guestbook---Complete-Advanced-Walkthrough) | Advanced web exploitation |
-| [Bypass Disable Functions](https://github.com/SHARAT-S-UNNITHAN/Bypass-Disable-Functions---TryHackMe-Walkthrough) | PHP internals abuse |
-| [Ice](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Ice-Room-Complete-Advanced-Walkthrough) | Windows · Icecast exploitation |
-| [Blue](https://github.com/SHARAT-S-UNNITHAN/TryHackMe-Blue-Room---Advanced-Walkthrough) | EternalBlue MS17-010 |
-| [RootMe](https://github.com/SHARAT-S-UNNITHAN/RootMe-Advanced-Walkthrough-with-Custom-Shell) | Custom shell · SUID privesc |
-| [CryptoCabana](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---CryptoCabana-Complete-Walkthrough) | Cloud · Azure exploitation |
-| [Towel on the Sunbed](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Towel-on-the-Sunbed-Complete-Walkthrough) | Business logic · race condition |
-| [Do Not Disturb](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Do-Not-Disturb-Complete-Boot2Root-Walkthrough) | Boot2Root · web |
-| [Overheard at Breakfast](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Overheard-at-Breakfast-Complete-OSINT-Walkthrough) | OSINT · social investigation |
-| [BeachBar](https://github.com/SHARAT-S-UNNITHAN/TryHackMe-BeachBar-Walkthrough) | Web · credential abuse |
-| [Chocolate Factory](https://github.com/SHARAT-S-UNNITHAN/Chocolate-Factory---Complete-Walkthrough) | Command injection |
-| [Anthem](https://github.com/SHARAT-S-UNNITHAN/Anthem-TryHackMe-Walkthrough) | Windows recon · privesc |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Jackpot-TryHackMe-Walkthrough"><kbd>Jackpot</kbd></a> | Boot2Root · Web exploitation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Red-Queen-Protocol-TryHackMe-Walkthrough"><kbd>Red Queen Protocol</kbd></a> | Multi-stage attack chain |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/SQHell-TryHackMe-Walkthrough"><kbd>SQHell</kbd></a> | SQL injection, five ways |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/GamingServer-TryHackMe-Walkthrough"><kbd>GamingServer</kbd></a> | LXD privilege escalation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/OWASP-Top-10-2025---Complete-Walkthrough"><kbd>OWASP Top 10 (2025)</kbd></a> | Full OWASP sweep |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/The-Guestbook---Complete-Advanced-Walkthrough"><kbd>The Guestbook</kbd></a> | Advanced web exploitation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Bypass-Disable-Functions---TryHackMe-Walkthrough"><kbd>Bypass Disable Functions</kbd></a> | PHP internals abuse |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Ice-Room-Complete-Advanced-Walkthrough"><kbd>Ice</kbd></a> | Windows · Icecast exploitation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe-Blue-Room---Advanced-Walkthrough"><kbd>Blue</kbd></a> | EternalBlue MS17-010 |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/RootMe-Advanced-Walkthrough-with-Custom-Shell"><kbd>RootMe</kbd></a> | Custom shell · SUID privesc |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---CryptoCabana-Complete-Walkthrough"><kbd>CryptoCabana</kbd></a> | Cloud · Azure exploitation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Towel-on-the-Sunbed-Complete-Walkthrough"><kbd>Towel on the Sunbed</kbd></a> | Business logic · race condition |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Do-Not-Disturb-Complete-Boot2Root-Walkthrough"><kbd>Do Not Disturb</kbd></a> | Boot2Root · web |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Overheard-at-Breakfast-Complete-OSINT-Walkthrough"><kbd>Overheard at Breakfast</kbd></a> | OSINT · social investigation |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe-BeachBar-Walkthrough"><kbd>BeachBar</kbd></a> | Web · credential abuse |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Chocolate-Factory---Complete-Walkthrough"><kbd>Chocolate Factory</kbd></a> | Command injection |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Anthem-TryHackMe-Walkthrough"><kbd>Anthem</kbd></a> | Windows recon · privesc |
 
 </details>
 
 <details>
-<summary><b>🟠 &nbsp;HackSmarter Labs &nbsp;—&nbsp; 6 walkthroughs</b></summary>
+<summary><b>HackSmarter Labs &nbsp;—&nbsp; 6 walkthroughs</b></summary>
 
 <br/>
 
 | Lab | Focus |
 | :--- | :--- |
-| [Queued](https://github.com/SHARAT-S-UNNITHAN/Queued-Walkthrough-Nyan-CMS-Queue-Injection-and-a-KMS-Protected-Root-Key) | Path traversal → AWS keys → SQS cron injection → KMS root key |
-| [Edge / VantaraOps](https://github.com/SHARAT-S-UNNITHAN/edge-vantaraops-writeup) | Assumed breach · Edge creds → VDI escape → PuTTY leak → root |
-| [Arasaka](https://github.com/SHARAT-S-UNNITHAN/Arasaka-Hack-Smarter-Labs) | Active Directory · AD CS · domain controller |
-| [Hunter](https://github.com/SHARAT-S-UNNITHAN/Hunter-HackSmarterLab) | Guided lab · Tib3rius & Gerry Auger |
-| [Incognito Travel](https://github.com/SHARAT-S-UNNITHAN/-Incognito-Travel-Hack-Smarter-Lab) | Web application chain |
-| [Pivots](https://github.com/SHARAT-S-UNNITHAN/Pivots-HackSmarter) | Network pivoting |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Queued-Walkthrough-Nyan-CMS-Queue-Injection-and-a-KMS-Protected-Root-Key"><kbd>Queued</kbd></a> | Path traversal → AWS keys → SQS cron injection → KMS root key |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/edge-vantaraops-writeup"><kbd>Edge / VantaraOps</kbd></a> | Assumed breach · Edge creds → VDI escape → PuTTY leak → root |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Arasaka-Hack-Smarter-Labs"><kbd>Arasaka</kbd></a> | Active Directory · AD CS · domain controller |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Hunter-HackSmarterLab"><kbd>Hunter</kbd></a> | Guided lab · Tib3rius & Gerry Auger |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/-Incognito-Travel-Hack-Smarter-Lab"><kbd>Incognito Travel</kbd></a> | Web application chain |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Pivots-HackSmarter"><kbd>Pivots</kbd></a> | Network pivoting |
 
 </details>
 
 <details>
-<summary><b>🔴 &nbsp;VulnHub Boxes &nbsp;—&nbsp; 4 walkthroughs</b></summary>
+<summary><b>VulnHub Boxes &nbsp;—&nbsp; 4 walkthroughs</b></summary>
 
 <br/>
 
 | Box | Focus |
 | :--- | :--- |
-| [DC-1](https://github.com/SHARAT-S-UNNITHAN/DC-1-VulnHub-From-Drupalgeddon-to-Root-A-Complete-Linux-Privilege-Escalation-Walkthrough) | Drupalgeddon → root |
-| [DC-2](https://github.com/SHARAT-S-UNNITHAN/DC-2-PENETRATION-TESTING-WALKTHROUGH) | WordPress · credential stuffing |
-| [Sunset: 1](https://github.com/SHARAT-S-UNNITHAN/Sunset-1---VulnHub-Walkthrough) | Recon → full root |
-| [Deathnote: 1](https://github.com/SHARAT-S-UNNITHAN/Deathnote-1-VulnHub-Walkthrough) | Web → privesc |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/DC-1-VulnHub-From-Drupalgeddon-to-Root-A-Complete-Linux-Privilege-Escalation-Walkthrough"><kbd>DC-1</kbd></a> | Drupalgeddon → root |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/DC-2-PENETRATION-TESTING-WALKTHROUGH"><kbd>DC-2</kbd></a> | WordPress · credential stuffing |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Sunset-1---VulnHub-Walkthrough"><kbd>Sunset: 1</kbd></a> | Recon → full root |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Deathnote-1-VulnHub-Walkthrough"><kbd>Deathnote: 1</kbd></a> | Web → privesc |
 
 </details>
 
 <details>
-<summary><b>⚫ &nbsp;Active Directory, Banking & CTF Chains &nbsp;—&nbsp; 8 deep dives</b></summary>
+<summary><b>Active Directory, Banking & CTF Chains &nbsp;—&nbsp; 8 deep dives</b></summary>
 
 <br/>
 
 | Target | Focus |
 | :--- | :--- |
-| [MartiniAD](https://github.com/SHARAT-S-UNNITHAN/MartiniAD-From-Anonymous-SMB-to-KRBTGT-A-Complete-Active-Directory-Pentest-Walkthrough) | Anonymous SMB → KRBTGT · published on Medium |
-| [CYBER BANK](https://github.com/SHARAT-S-UNNITHAN/CYBER-BANK-Walkthrough) | 9/9 flags · Node/Express + MySQL + nginx · root shell |
-| [New Hire (HTB)](https://github.com/SHARAT-S-UNNITHAN/New-Hire-HTB) | Hack The Box · Windows |
-| [PentestGarage Exam Box](https://github.com/SHARAT-S-UNNITHAN/PentestGarage-CTF-exam-box-1) | Exam-style CTF |
-| [Brooklyn Nine-Nine](https://github.com/SHARAT-S-UNNITHAN/Brooklyn-Nine-Nine-CTF---Complete-Walkthrough) | CTF chain |
-| [Management Wants a Word](https://github.com/SHARAT-S-UNNITHAN/Management-Wants-a-Word-Complete-Walkthrough) | Corporate CTF scenario |
-| [Linux Privilege Escalation](https://github.com/SHARAT-S-UNNITHAN/TryHackMe-Linux-Privilege-Escalation) | Enumeration → root |
-| [Linux Fundamentals Part 1](https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Linux-Fundamentals-Part-1-Walkthrough) | Foundations |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/MartiniAD-From-Anonymous-SMB-to-KRBTGT-A-Complete-Active-Directory-Pentest-Walkthrough"><kbd>MartiniAD</kbd></a> | Anonymous SMB → KRBTGT · published on Medium |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/CYBER-BANK-Walkthrough"><kbd>CYBER BANK</kbd></a> | 9/9 flags · Node/Express + MySQL + nginx · root shell |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/New-Hire-HTB"><kbd>New Hire (HTB)</kbd></a> | Hack The Box · Windows |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/PentestGarage-CTF-exam-box-1"><kbd>PentestGarage Exam Box</kbd></a> | Exam-style CTF |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Brooklyn-Nine-Nine-CTF---Complete-Walkthrough"><kbd>Brooklyn Nine-Nine</kbd></a> | CTF chain |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/Management-Wants-a-Word-Complete-Walkthrough"><kbd>Management Wants a Word</kbd></a> | Corporate CTF scenario |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe-Linux-Privilege-Escalation"><kbd>Linux Privilege Escalation</kbd></a> | Enumeration → root |
+| <a href="https://github.com/SHARAT-S-UNNITHAN/TryHackMe---Linux-Fundamentals-Part-1-Walkthrough"><kbd>Linux Fundamentals Part 1</kbd></a> | Foundations |
 
 </details>
 
 <details>
-<summary><b>🛠️ &nbsp;Security tooling I built &nbsp;—&nbsp; Bash & Python</b></summary>
+<summary><b>Security tooling I built &nbsp;—&nbsp; Bash & Python</b></summary>
 
 <br/>
 
@@ -954,7 +998,10 @@ Natural-language expense capture with ML-driven budget prediction.
 <tr>
 <td width="50%" valign="top">
 
-**[🕵️ OSINT Recon Pro](https://github.com/SHARAT-S-UNNITHAN/OSINT-Recon-Pro)**<br/>
+<a href="https://github.com/SHARAT-S-UNNITHAN/OSINT-Recon-Pro" target="_blank">
+  <img src="https://img.shields.io/badge/OSINT_RECON_PRO-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="OSINT Recon Pro"/>
+</a>
+
 <sub>25+ platforms · TOR integration · multi-source intel</sub>
 
 `Shell`
@@ -962,7 +1009,10 @@ Natural-language expense capture with ML-driven budget prediction.
 </td>
 <td width="50%" valign="top">
 
-**[🖥️ System Control Center](https://github.com/SHARAT-S-UNNITHAN/System-Control-Center---Advanced-Bash-System-Management-Suite)**<br/>
+<a href="https://github.com/SHARAT-S-UNNITHAN/System-Control-Center---Advanced-Bash-System-Management-Suite" target="_blank">
+  <img src="https://img.shields.io/badge/SYSTEM_CONTROL_CENTER-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="System Control Center"/>
+</a>
+
 <sub>Real-time hardware, network, WiFi & Bluetooth dashboard</sub>
 
 `Bash`
@@ -972,7 +1022,10 @@ Natural-language expense capture with ML-driven budget prediction.
 <tr>
 <td width="50%" valign="top">
 
-**[🎭 MAC Spoofer Pro](https://github.com/SHARAT-S-UNNITHAN/MAC-Spoofer-Pro)**<br/>
+<a href="https://github.com/SHARAT-S-UNNITHAN/MAC-Spoofer-Pro" target="_blank">
+  <img src="https://img.shields.io/badge/MAC_SPOOFER_PRO-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="MAC Spoofer Pro"/>
+</a>
+
 <sub>ASCII terminal UI + GUI mode · Linux privacy tool</sub>
 
 `Shell`
@@ -980,7 +1033,10 @@ Natural-language expense capture with ML-driven budget prediction.
 </td>
 <td width="50%" valign="top">
 
-**[🔒 Kali TOR Installer](https://github.com/SHARAT-S-UNNITHAN/Kali-TOR-Installer)**<br/>
+<a href="https://github.com/SHARAT-S-UNNITHAN/Kali-TOR-Installer" target="_blank">
+  <img src="https://img.shields.io/badge/KALI_TOR_INSTALLER-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Kali TOR Installer"/>
+</a>
+
 <sub>Fixes the infamous torbrowser-launcher candidate bug</sub>
 
 `Shell`
