@@ -42,34 +42,13 @@
 
 </div>
 
-<!-- ══════════════════════ NEOFETCH CARD ══════════════════════ -->
+<!-- ══════════════════════ PROFILE CARD ══════════════════════ -->
 
 <div align="center">
 
-```
-┌────────────────────────────────────┬────────────────────────────────┐
-│                                    │ sharat@kerala                  │
-│                   ..               │ ------------------------------ │
-│                    .:              │ OS ........ BCA | 2026         │
-│        .---==--.   .:.             │ Host ...... Kerala, India      │
-│       :*%%%###**+=-..:.    ..      │ Role ...... Full Stack Dev     │
-│      .+@@@%###***+*- ..    .       │ Focus ..... Security           │
-│     .=#%###%#####**:  .            │ Repos ..... 77 public          │
-│     :#%*+-=*##*=-:--               │ Certs ..... 7 verified         │
-│    :-@%*=.:+%+::::-+               │ Uptime .... since 2023         │
-│   .%*@@%#**%%+:-:-=#:              │ Shell ..... bash / zsh         │
-│    ##@@@@%%@@*++*###+.    .        │ Editor .... VS Code            │
-│    #@@@@@#%*#-=*%##%=  .  .        │ Langs ..... TS | Py | JS       │
-│     .%@@+-=+=-::=*##-  .           │ Stack ..... Next | Django      │
-│      =@%=-+++=:.-+*:               │ Data ...... MySQL | Mongo      │
-│      .%*#%@%**+++=+                │ Cloud ..... AWS | Vercel       │
-│       ***#%%#*+-:-=                │ AI/ML ..... TensorFlow         │
-│       :***+=-:..:-=:  .            │ Design .... Figma | Canva      │
-│       .==+-::-===-=*-              │ Gaming .... Valorant           │
-│        .:---=====-:.               │ Status .... open to work       │
-│           ..::::.                  │ ------------------------------ │
-└────────────────────────────────────┴────────────────────────────────┘
-```
+<a href="https://github.com/SHARAT-S-UNNITHAN" target="_blank">
+  <img src="https://raw.githubusercontent.com/SHARAT-S-UNNITHAN/SHARAT-S-UNNITHAN/main/assets/profile-card.svg" alt="Sharat S Unnithan — Full Stack Developer and Security Researcher" width="100%"/>
+</a>
 
 </div>
 
